@@ -1,13 +1,3 @@
----
-title: "👀 Preview"
-aliases: "👀 Preview"
-linter-yaml-title-alias: "👀 Preview"
-date created: 2026-05-15
-date modified: 2026-07-21
----
-
-<!-- @format -->
-
 <div align="center">
   <img src="https://github.com/sxyazi/yazi/blob/main/assets/logo.png?raw=true" alt="Yazi logo" width="20%">
 </div>

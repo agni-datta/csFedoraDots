@@ -1,13 +1,3 @@
----
-title: SETUP
-aliases: SETUP
-linter-yaml-title-alias: SETUP
-date created: Friday, March 6th 2026, 9:35:03 pm
-date modified: Friday, March 6th 2026, 9:39:28 pm
----
-
-<!-- @format -->
-
 ```table-of-contents
 title:
 style: nestedList # TOC style (nestedList|nestedOrderedList|inlineFirstLevel)

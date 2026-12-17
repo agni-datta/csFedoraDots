@@ -1,13 +1,3 @@
----
-title: WORKFLOW
-aliases: WORKFLOW
-linter-yaml-title-alias: WORKFLOW
-date created: Friday, March 6th 2026, 9:35:11 pm
-date modified: Friday, March 6th 2026, 9:39:07 pm
----
-
-<!-- @format -->
-
 ## csFedoraDots: Configuration Layout and Sync Workflow
 
 This document describes the structure of the csFedoraDots dotfiles repository and

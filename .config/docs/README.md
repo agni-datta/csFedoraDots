@@ -1,13 +1,3 @@
----
-title: "csFedoraDots"
-aliases: "csFedoraDots"
-linter-yaml-title-alias: "csFedoraDots"
-date created: Wednesday, October 8th 2025, 11:43:21 pm
-date modified: 2026-07-21
----
-
-<!-- @format -->
-
 # csFedoraDots
 
 ## TL;DR

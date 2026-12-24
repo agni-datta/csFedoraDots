@@ -24,4 +24,4 @@ The symlink and update scripts can move files, stage changes, commit, or push. R
 
 ## License
 
-No separate license is provided; applicable law reserves all otherwise ungranted rights.
+These dotfiles are available under the [MIT License](LICENSE).
